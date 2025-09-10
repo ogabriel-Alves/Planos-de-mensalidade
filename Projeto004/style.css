@@ -1,0 +1,130 @@
+body{
+    margin: 0 auto;
+    padding: 0;
+    background-color: #0c1014;
+    max-width: 850px;
+    width: 90%;
+    align-items:center;    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+header {
+    display: flex;
+    background-color: #05080a;
+    justify-content: space-between  ;
+    width: 850px;
+    padding: 0px 10px;
+}
+
+.conteiner-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title{
+    color: white;
+    text-transform: uppercase;
+}
+
+.conteiner-menu li{
+    color:white;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.header-destaque{
+    background-color: #cbe300;
+    border-radius: 6px ;
+    color: black;
+    pointer-events: none;
+}
+
+.conteiner-menu a{
+    padding: 10px;
+}
+
+.conteiner-menu a:hover{
+    text-decoration: underline;
+}
+
+.title-principal{
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+/*CONTEÚDO DE PLANOS*/
+
+.pricing{
+    padding: 10px 5px;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.pricing-plan{
+    background-color: #1f262c;
+    padding: 30px;
+    flex: 1;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px -6px black;
+    display: flex;
+    flex-direction: column;
+}
+
+.class-plan__title{
+    text-transform: uppercase;
+    color: white;
+    border-bottom: solid 2px #cbe300;
+    margin-top: 0;
+    padding-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.pricing-plan p{
+    margin-top: 0;
+    color: white;
+
+}
+
+.pricing-plan__price{
+    font-size: 30px;
+}
+
+.pricing-plan__features{
+    margin: 0, 0, 35px;
+    font-size: 12px;
+    padding-left: 16px;
+    color: #b5b5b5;
+    line-height: 1.8;
+    flex-grow: 1;
+}
+
+.pricing-plan__features li::marker{
+    color: #cbe300;
+}
+
+.pricing-plan__button{
+    font-size: 16px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    background-color: #cbe300;
+    padding: 5px 15px;
+    border-radius: 5px;
+    color: black;
+}
+
+.pricing-plan__button:hover{
+    outline: 1px solid #cbe300;
+    color: white;
+    background-color: #1f262c;
+}
